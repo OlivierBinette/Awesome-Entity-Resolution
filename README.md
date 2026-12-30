@@ -29,6 +29,7 @@
 - [exchanger](https://github.com/cleanzr/exchanger) (R, C++) - More flexible Bayesian graphical entity resolution on your laptop.
 - [RELAIS](https://www.istat.it/en/methods-and-tools/methods-and-it-tools/process/processing-tools/relais) (R, SQL, Java) - Record linkage software used at the Italian National Statistics Institute.
 - [MatchFlow](https://github.com/madmatcher/matchflow) (Spark, Python) - Library for composing entity matching workflows.
+- [dedup-toolkit](https://github.com/OsamehCode/dedup-toolkit) (Python) - Record deduplication/record linkage with Persian/Arabic-aware normalization, Levenshtein + Jaro-Winkler, blocking, weighted scoring and union-find clustering. Stdlib-first.
 
 ### Evaluation
 
